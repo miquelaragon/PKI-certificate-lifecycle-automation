@@ -1,0 +1,15 @@
+{
+  "acme_account_name": "letsencrypt-staging",
+  "allowed_domains": [
+    "cse-demo.net"
+  ],
+  "allowed_domain_options": [
+    "bare_domains",
+    "subdomains"
+  ],
+  "allowed_challenge_types": [
+    "dns-01"
+  ],
+  "csr_generate_key_type": "ec-256",
+  "csr_identifier_population": "cn_first"
+}

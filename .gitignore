@@ -1,0 +1,18 @@
+# Secrets and certificate material
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.tfstate
+*.tfstate.*
+.env
+.env.*
+secrets.*
+
+# Local artifacts
+.DS_Store
+.vscode/
+.idea/
+*.log
+private/

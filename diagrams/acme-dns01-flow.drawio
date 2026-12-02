@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net" agent="Microsoft Copilot">
+  <diagram id="acme-v2" name="ACME DNS-01 Flow">
+    <mxGraphModel dx="1598" dy="938" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t" parent="1" style="text;html=1;align=center;fontSize=28;fontStyle=1;fontColor=#161616;" value="ACME DNS-01 Validation Flow" vertex="1">
+          <mxGeometry height="45" width="760" x="420" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="s" parent="1" style="text;html=1;align=center;fontSize=15;fontColor=#525252;" value="How domain control is proven before a certificate is issued" vertex="1">
+          <mxGeometry height="30" width="600" x="500" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="concert" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0F62FE;strokeColor=#0043CE;fontColor=#FFFFFF;fontSize=18;arcSize=10;" value="&lt;b&gt;IBM Concert&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Workflow orchestration&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="250" x="80" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="vault" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7D6;strokeColor=#FFB000;fontColor=#161616;fontSize=17;arcSize=10;" value="&lt;b&gt;HashiCorp Vault Enterprise&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;PKI External CA / ACME client&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="300" x="450" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="ca" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4F4F4;strokeColor=#525252;fontColor=#161616;fontSize=17;arcSize=10;" value="&lt;b&gt;Let&#39;s Encrypt Staging&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;External Certificate Authority&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="270" x="875" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="dns" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF0F7;strokeColor=#D02670;fontColor=#161616;fontSize=18;arcSize=10;" value="&lt;b&gt;NS1&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:13px&quot;&gt;Authoritative DNS&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="250" x="1270" y="135" as="geometry" />
+        </mxCell>
+        <mxCell id="l1" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=none;dashed=1;strokeColor=#C6C6C6;strokeWidth=6;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="205" y="235" as="sourcePoint" />
+            <mxPoint x="205" y="820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l2" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=none;dashed=1;strokeColor=#C6C6C6;strokeWidth=6;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="235" as="sourcePoint" />
+            <mxPoint x="600" y="820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l3" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=none;dashed=1;strokeColor=#C6C6C6;strokeWidth=6;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1010" y="235" as="sourcePoint" />
+            <mxPoint x="1010" y="820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l4" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=none;dashed=1;strokeColor=#C6C6C6;strokeWidth=6;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1395" y="235" as="sourcePoint" />
+            <mxPoint x="1395" y="820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#0F62FE;strokeWidth=2;fontSize=13;fontColor=#0043CE;labelBackgroundColor=#FFFFFF;" value="1   Request certificate">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="205" y="285" as="sourcePoint" />
+            <mxPoint x="600" y="285" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#0F62FE;strokeWidth=2;fontSize=13;fontColor=#0043CE;labelBackgroundColor=#FFFFFF;" value="2   ACME newOrder">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="350" as="sourcePoint" />
+            <mxPoint x="1010" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#D02670;strokeWidth=2;fontSize=13;fontColor=#8A1450;labelBackgroundColor=#FFFFFF;" value="3   DNS-01 challenge">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1010" y="415" as="sourcePoint" />
+            <mxPoint x="600" y="415" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m4" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#D02670;strokeWidth=2;fontSize=13;fontColor=#8A1450;labelBackgroundColor=#FFFFFF;" value="4   Challenge data">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="600" y="480" as="sourcePoint" />
+            <mxPoint x="205" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m5" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#D02670;strokeWidth=2;fontSize=13;fontColor=#8A1450;labelBackgroundColor=#FFFFFF;" value="5   Publish TXT">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="205" y="545" as="sourcePoint" />
+            <mxPoint x="1395" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#D02670;strokeWidth=2;dashed=1;fontSize=13;fontColor=#8A1450;labelBackgroundColor=#FFFFFF;" value="6   Query authoritative DNS">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1010" y="675" as="sourcePoint" />
+            <mxPoint x="1395" y="675" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m7" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#24A148;strokeWidth=2;fontSize=13;fontColor=#198038;labelBackgroundColor=#FFFFFF;" value="7   TXT value matches">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1395" y="735" as="sourcePoint" />
+            <mxPoint x="1010" y="735" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m8" edge="1" parent="1" style="edgeStyle=none;html=1;endArrow=block;endFill=1;strokeColor=#24A148;strokeWidth=2;fontSize=13;fontColor=#198038;labelBackgroundColor=#FFFFFF;" value="8   Challenge valid / certificate issued">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1010" y="795" as="sourcePoint" />
+            <mxPoint x="600" y="795" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="txt" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D02670;strokeWidth=2;fontColor=#161616;fontSize=14;arcSize=8;align=center;" value="&lt;b&gt;Temporary DNS-01 proof&lt;/b&gt;&lt;br&gt;&lt;font face=&quot;monospace&quot; style=&quot;font-size:13px&quot;&gt;_acme-challenge.app.example.com&lt;br&gt;TXT = &amp;lt;challenge value&amp;gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="72" width="390" x="1130" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4F4F4;strokeColor=#C6C6C6;fontColor=#393939;fontSize=14;align=center;verticalAlign=middle;" value="&lt;b&gt;Key idea:&lt;/b&gt; Concert publishes the value exposed through Vault. The CA then resolves DNS independently and only issues the certificate after the expected TXT value is visible." vertex="1">
+          <mxGeometry height="65" width="980" x="310" y="860" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
