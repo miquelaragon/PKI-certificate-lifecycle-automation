@@ -393,13 +393,13 @@ Depending on the target platform and operational requirements, a reload may also
 
 ### Deployment implementation
 
-../assets/concert-workflow-deployment.png
+![Certificate deployment workflow in IBM Concert](../assets/concert-workflow-deployment.png)
 
 *The deployment section prepares the certificate material, uses Ansible to place it on the target system, evaluates the deployment result, and only then continues to the SSH operation used to restart HAProxy.*
 
 ### Successful workflow completion
 
-../assets/concert-workflow-success.png
+![Successful IBM Concert workflow execution](../assets/concert-workflow-success.png)
 
 *A successful execution reaches the final workflow state after certificate issuance, certificate retrieval, deployment to the target system, and the HAProxy service operation.*
 
@@ -451,7 +451,7 @@ The following capabilities are not currently implemented as active workflow step
 
 The final validation is performed against the TLS endpoint itself.
 
-../assets/endpoint-certificate-validation.png
+![TLS certificate validation on the final endpoint](../assets/endpoint-certificate-validation.png)
 
 The certificate viewer confirms that HAProxy is presenting a certificate for:
 
